@@ -2,4 +2,4 @@
 Aqui esta todas las secciones para poder analisar mi projetco de manera simple.
 
 ## indice de navegacion
-[explicacion del projecto](/projecto.md)
+[explicacion del projecto](/Projecto.md)
